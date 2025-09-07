@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Voter_eligible_check</fullName>
+    <active>true</active>
+    <errorConditionFormula>Age__c &lt; 18  ||  NOT(ISPICKVAL(Country__c , &apos;India&apos;))</errorConditionFormula>
+    <errorMessage>You are not applicable for Voter list.</errorMessage>
+</ValidationRule>

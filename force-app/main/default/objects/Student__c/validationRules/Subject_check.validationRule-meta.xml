@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subject_check</fullName>
+    <active>false</active>
+    <errorConditionFormula>ISPICKVAL( Subject__c , &apos;C&apos;) ||  ISPICKVAL( Subject__c , &apos;Java&apos;)</errorConditionFormula>
+    <errorDisplayField>Subject__c</errorDisplayField>
+    <errorMessage>This Job is not for this Subject.</errorMessage>
+</ValidationRule>
